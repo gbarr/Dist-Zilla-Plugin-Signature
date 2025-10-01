@@ -1,4 +1,5 @@
 {{$NEXT}}
+  * If env var MODULE_SIGNATURE_AUTHOR is not set, use the first distribution author
 
 1.100930 -- Fri Apr 02 19:25:38 CDT 2010
   * use Dist::Zilla::Role::BeforeArchive now it is in core
